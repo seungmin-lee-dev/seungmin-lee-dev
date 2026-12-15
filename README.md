@@ -2,7 +2,7 @@
 
 Cloud · Infrastructure · DevOps · DNS Lab
 
-선문대 DNS Lab에서 15노드 k3s GitOps를 운영합니다. 외부 포트는 열지 않고, 권한은 PR로만 바꾸며, 실패한 배포는 바로 되돌리게 둡니다. CI 대기는 46분에서 4분으로 줄었습니다.
+DNS Lab에서 15노드 k3s GitOps를 운영합니다. 외부 포트는 열지 않고, 권한은 PR로만 바꾸며, 실패한 배포는 바로 되돌리게 둡니다. CI 대기는 46분에서 4분으로 줄었습니다.
 
 클러스터와 고객사 저장소는 비공개입니다. 구조와 측정 기록은 [포트폴리오](https://portfolio-mu-red-22.vercel.app/)에 있습니다.
 
