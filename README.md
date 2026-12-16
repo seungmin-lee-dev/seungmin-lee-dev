@@ -1,6 +1,6 @@
 # 이승민 · Cloud & Infrastructure Engineer
 
-선문대학교 DNS Lab에서 기업 고객과 서비스 전환 방식을 설계하고, 팀과 함께 15노드 Kubernetes 클러스터를 운영합니다. 직접 서비스 7개와 개발 DB 6개를 이관했고, 여러 팀이 쓰는 CI의 최대 대기 시간을 **46분에서 4분 이하로** 줄였습니다.
+DNS Lab에서 기업 고객과 서비스 전환 방식을 설계하고, 팀과 함께 15노드 Kubernetes 클러스터를 운영합니다. 직접 서비스 7개와 개발 DB 6개를 이관했고, 여러 팀이 쓰는 CI의 최대 대기 시간을 **46분에서 4분 이하로** 줄였습니다.
 
 [포트폴리오](https://seungmin-lee-dev.vercel.app/) · [이력서 PDF](https://seungmin-lee-dev.vercel.app/resume.pdf) · [English](https://seungmin-lee-dev.vercel.app/en) · [이메일](mailto:skdhfel8@gmail.com)
 
